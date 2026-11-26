@@ -1,0 +1,16 @@
+.nav-link {
+    color: white !important;
+}
+.carousel-item {
+    margin-top: 50px;
+    margin-left: 320px;
+    width: 600px;
+    height: 400px;
+}
+.card {
+    width: 100px;
+    height: 300px;
+    margin-top: 20px;
+    display: inline-block;
+    margin-left: 200px;
+}
